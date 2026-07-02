@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-white font-sans antialiased overflow-x-hidden;
+    background-color: #0F0F0F;
+  }
+
+  /* Custom Selection styling */
+  ::selection {
+    @apply bg-brand-red text-white;
+  }
+}
+
+/* Custom Scrollbar for premium dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F0F0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2D2D2D;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E53E3E;
+}
+
+/* Custom styles for glowing glass effects */
+.glassmorphism {
+  background: rgba(21, 21, 21, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(45, 45, 45, 0.5);
+}
+
+.glow-red {
+  box-shadow: 0 0 40px -10px rgba(229, 62, 62, 0.15);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 25px -5px rgba(229, 62, 62, 0.25);
+  transform: translateY(-4px);
+}
